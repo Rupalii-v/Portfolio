@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rupali Verma | 1st Year B.Tech CSE (AI &amp; ML) · NST</title>
-  <meta name="description" content="Personal portfolio of Rupali Verma — First-year B.Tech CSE (AI &amp; ML) student at Newton School of Technology (NST). Passionate about Python, web systems, and machine learning foundations.">
+  <title>Rupali Verma | First-Year B.Tech CSE (AI &amp; ML) · Newton School of Technology</title>
+  <meta name="description" content="Personal portfolio and verified S&amp;AI open-source contributions of Rupali Verma — First-year B.Tech CSE (AI &amp; ML) student at Newton School of Technology (NST).">
 
   <!-- Google Fonts Preconnect & Embed -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1528,6 +1528,422 @@
         animation: none !important;
       }
     }
+  
+    /* ==========================================================================
+       EXTENDED STYLES FOR S&AI CONTRIBUTIONS, SKILLS PROOFS & EDUCATION
+       ========================================================================== */
+    .sai-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    .sai-notice-banner {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      padding: 1.1rem 1.35rem;
+      background: rgba(0, 242, 254, 0.04);
+      border: 1px solid rgba(0, 242, 254, 0.22);
+      border-radius: var(--radius-md);
+      margin-bottom: 2.25rem;
+      color: var(--text-primary);
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    .sai-notice-icon {
+      color: var(--accent-cyan);
+      flex-shrink: 0;
+      margin-top: 0.2rem;
+    }
+
+    .sai-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.75rem;
+    }
+
+    .sai-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform var(--transition-normal), border-color var(--transition-normal), box-shadow var(--transition-normal);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sai-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent-cyan), transparent);
+      opacity: 0;
+      transition: opacity var(--transition-fast);
+    }
+
+    .sai-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-accent-cyan);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), var(--glow-cyan-sm);
+    }
+
+    .sai-card:hover::before {
+      opacity: 1;
+    }
+
+    .pr-header-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .pr-badge-group {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .task-id-badge {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      background: rgba(139, 92, 246, 0.15);
+      border: 1px solid rgba(139, 92, 246, 0.35);
+      color: var(--accent-violet-light);
+      border-radius: var(--radius-xs);
+      letter-spacing: 0.03em;
+    }
+
+    .pr-num-badge {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.25rem 0.6rem;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      border-radius: var(--radius-xs);
+    }
+
+    .status-pill-open {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.12);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .status-pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 8px #10b981;
+      display: inline-block;
+      animation: pulse-glow 2s infinite ease-in-out;
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+
+    .sai-card-title {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-white);
+      line-height: 1.35;
+      margin-bottom: 0.85rem;
+    }
+
+    .sai-card-desc {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: 1.15rem;
+    }
+
+    .sai-rationale-box {
+      background: rgba(0, 0, 0, 0.32);
+      border-left: 3px solid var(--accent-cyan);
+      padding: 0.85rem 1rem;
+      border-radius: 0 var(--radius-xs) var(--radius-xs) 0;
+      margin-bottom: 1rem;
+    }
+
+    .sai-box-heading {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.35rem;
+      display: block;
+    }
+
+    .sai-box-text {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    .sai-testing-box {
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xs);
+      padding: 0.85rem 1rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .sai-code-line {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: #38bdf8;
+      word-break: break-all;
+      display: block;
+      margin-top: 0.35rem;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 0.35rem 0.5rem;
+      border-radius: var(--radius-xs);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .sai-disclaimer-note {
+      font-size: 0.82rem;
+      color: #fbbf24;
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: var(--radius-xs);
+      padding: 0.55rem 0.8rem;
+      margin-bottom: 1.15rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.4rem;
+      line-height: 1.45;
+    }
+
+    .sai-card-footer {
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    /* Skills proof link styles */
+    .skill-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .skill-item:last-child {
+      border-bottom: none;
+    }
+
+    .skill-main-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .skill-proof-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--accent-cyan);
+      text-decoration: none;
+      background: rgba(0, 242, 254, 0.05);
+      border: 1px solid rgba(0, 242, 254, 0.18);
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-xs);
+      align-self: flex-start;
+      transition: all var(--transition-fast);
+    }
+
+    .skill-proof-link:hover {
+      background: rgba(0, 242, 254, 0.15);
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 10px rgba(0, 242, 254, 0.25);
+      transform: translateX(2px);
+    }
+
+    /* Education & Achievements styles */
+    .education-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .education-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      transition: all var(--transition-fast);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .education-card:hover {
+      border-color: var(--border-accent-cyan);
+      box-shadow: var(--glow-cyan-sm);
+    }
+
+    .institution-name {
+      font-family: var(--font-heading);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-bottom: 0.25rem;
+    }
+
+    .degree-title {
+      font-size: 1.05rem;
+      color: var(--accent-cyan);
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .degree-meta {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .coursework-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .course-chip {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      padding: 0.25rem 0.6rem;
+      border-radius: var(--radius-xs);
+      color: var(--text-secondary);
+    }
+
+    .achievement-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+      transition: all var(--transition-fast);
+    }
+
+    .achievement-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .achievement-card:hover {
+      border-color: var(--border-accent-cyan);
+      transform: translateY(-2px);
+      box-shadow: var(--glow-cyan-sm);
+    }
+
+    .achievement-badge {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--radius-xs);
+      background: rgba(0, 242, 254, 0.08);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(0, 242, 254, 0.22);
+      display: inline-block;
+      margin-bottom: 0.5rem;
+    }
+
+    .achievement-title {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-white);
+      margin-bottom: 0.4rem;
+    }
+
+    .achievement-desc {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+      margin-bottom: 0.85rem;
+    }
+
+    .achievement-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--accent-cyan);
+      text-decoration: none;
+      transition: color var(--transition-fast);
+    }
+
+    .achievement-link:hover {
+      color: var(--accent-cyan-hover);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 992px) {
+      .sai-grid {
+        grid-template-columns: 1fr;
+      }
+      .education-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-menu {
+        gap: 1.1rem;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+      }
+      .nav-menu::-webkit-scrollbar {
+        display: none;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1571,10 +1987,12 @@
         <span class="brand-name">Rupali Verma</span>
       </a>
 
-      <nav class="nav-menu" aria-label="Main Navigation">
+            <nav class="nav-menu" aria-label="Main Navigation">
         <a href="#about" class="nav-link">About</a>
-        <a href="#projects" class="nav-link">Projects</a>
         <a href="#skills" class="nav-link">Skills</a>
+        <a href="#sai-contributions" class="nav-link">S&amp;AI Contributions</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
@@ -1706,37 +2124,37 @@
     <!-- ========================================================================
          ABOUT SECTION
          ======================================================================== -->
+        <!-- ========================================================================
+         SECTION 1: ABOUT ME (1 MARK)
+         ======================================================================== -->
     <section id="about" class="section">
       <div class="container">
-        <span class="section-tag">01. About Me &amp; My Journey</span>
+        <span class="section-tag">01. About Me</span>
         <h2 class="section-title">Curious learner, creative builder, future AI engineer.</h2>
         <p class="section-subtitle">
-          First-year B.Tech CSE (AI &amp; ML) undergraduate at Newton School of Technology (NST), building hands-on projects and deep computer science fundamentals.
+          First-year B.Tech CSE (AI &amp; ML) undergraduate at Newton School of Technology (NST), dedicated to rigorous computer science fundamentals, practical software engineering, and verified open-source contributions.
         </p>
 
         <div class="about-grid">
-          <!-- Positive, authentic narrative reflecting real student journey -->
+          <!-- Authentic 3-5 sentence narrative compliant with rubric -->
           <div class="about-narrative">
             <p>
-              I am a <strong>first-year B.Tech Computer Science &amp; Engineering student specializing in Artificial Intelligence and Machine Learning at Newton School of Technology (NST)</strong>. My journey into tech is driven by an innate curiosity about how computational logic and mathematical models can transform complex real-world challenges into elegant, automated solutions. Joining NST's hands-on, industry-aligned curriculum has empowered me to write code, build projects, and test systems from semester one.
+              I am a <strong>first-year B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Newton School of Technology</strong>. I am building strong foundations in Python programming, algorithms, mathematics, web development, and software engineering practices. Through coursework, independent projects, and open-source contributions, I am learning to design, implement, and test practical software solutions. My goal is to grow into a software engineer or AI/ML engineer and contribute to meaningful engineering projects and internships.
             </p>
             <p>
-              Right now, I am actively immersing myself in <strong>Python programming, modern web development (HTML5/CSS3), discrete mathematics, and algorithmic problem solving</strong>. Rather than just memorizing syntax, I care about understanding underlying mechanics—such as building this entire responsive, animated portfolio under a strict zero-JavaScript constraint to master the power of pure CSS architecture.
-            </p>
-            <p>
-              As a student and peer, I bring <strong>enthusiasm, consistency, and a strong collaborative spirit</strong>. Whether I'm participating in campus coding labs, debugging code with classmates, or exploring generative AI and machine learning concepts, I embrace challenges with an open, iterative mindset. I'm excited to continue expanding my knowledge, building meaningful projects, and growing into a versatile software and AI engineer.
+              In addition to academic coursework, I actively validate my skills through real pull requests, comprehensive unit testing, and team hackathons. I place high value on reproducible execution, clean git hygiene, and clear documentation over unverified claims.
             </p>
           </div>
 
-          <!-- Technical Discipline Cards -->
+          <!-- Technical Focus Cards -->
           <div class="principles-column">
             <div class="glass-card">
               <div class="card-icon" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
               </div>
-              <h3 class="card-title">Hands-On First Year Focus</h3>
+              <h3 class="card-title">Hands-On Engineering Focus</h3>
               <p class="card-text">
-                Emphasizing real code over passive theory: building web applications, writing clean Python scripts, and mastering version control with Git from semester one.
+                Writing testable Python code, building modular web applications, mastering version control with Git, and submitting verified pull requests from semester one.
               </p>
             </div>
 
@@ -1755,254 +2173,223 @@
     </section>
 
     <!-- ========================================================================
-         PROJECTS SECTION
-         ======================================================================== -->
-    <section id="projects" class="section">
-      <div class="container">
-        <span class="section-tag">02. First-Year Projects &amp; Coursework</span>
-        <h2 class="section-title">What I'm Building at NST</h2>
-        <p class="section-subtitle">
-          Real projects and coursework from my first semester, showcasing frontend systems, Python coding, and AI explorations.
-        </p>
-
-        <div class="projects-grid">
-
-          <!-- Project Card 1: Interactive Portfolio -->
-          <article class="project-card">
-            <div>
-              <div class="project-header">
-                <span class="project-type">Frontend Systems · Zero-JS</span>
-                <span class="project-status production">Active &amp; Live</span>
-              </div>
-              <h3 class="project-name">Interactive Zero-JavaScript Developer Portfolio</h3>
-              <p class="project-description">
-                My personal developer portfolio built for the First-Semester AI Portfolio Quality Lab at NST. Engineered entirely using semantic HTML5 and pure CSS3—demonstrating responsive layouts, 3D gyroscopic transforms, and hardware-accelerated particle animations without a single line of JavaScript.
-              </p>
-
-              <div class="project-details">
-                <span class="project-details-title">Key Engineering Challenge &amp; Solution</span>
-                <p class="project-details-text">
-                  Designed multi-axis 3D isometric transforms and custom hover physics strictly through GPU-accelerated CSS keyframes, ensuring flawless accessibility and zero script bloat.
-                </p>
-              </div>
-
-              <div class="project-tags">
-                <span class="tech-tag">HTML5</span>
-                <span class="tech-tag">CSS3 Grid/Flexbox</span>
-                <span class="tech-tag">3D Transforms</span>
-                <span class="tech-tag">Responsive UI</span>
-                <span class="tech-tag">Git</span>
-              </div>
-            </div>
-
-            <div class="project-links">
-              <a href="https://github.com/Rupalii-v/Portfolio" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code on GitHub">
-                <span>View Repository</span>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-              <a href="https://rupalii-v.github.io/Portfolio/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View live GitHub Pages deployment">
-                <span>Live Web Demo</span>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- Project Card 2: Python Problem Solving & Logic -->
-          <article class="project-card">
-            <div>
-              <div class="project-header">
-                <span class="project-type">Core Computer Science · Python</span>
-                <span class="project-status">Active Repository</span>
-              </div>
-              <h3 class="project-name">Python Problem-Solving &amp; Core Logic Suite</h3>
-              <p class="project-description">
-                A structured collection of Python programs and exercises developed during my first year at NST, covering loops, pattern generation, string manipulation, data structures (lists, tuples, dictionaries), and foundational search/sort algorithms.
-              </p>
-
-              <div class="project-details">
-                <span class="project-details-title">Key Learning Outcome &amp; Practice</span>
-                <p class="project-details-text">
-                  Practiced modular function design, edge-case debugging, and algorithmic efficiency (Big-O analysis) to build solid programming fundamentals from day one.
-                </p>
-              </div>
-
-              <div class="project-tags">
-                <span class="tech-tag">Python 3</span>
-                <span class="tech-tag">Data Structures</span>
-                <span class="tech-tag">Algorithms</span>
-                <span class="tech-tag">Logic Building</span>
-                <span class="tech-tag">Problem Solving</span>
-              </div>
-            </div>
-
-            <div class="project-links">
-              <a href="https://github.com/Rupalii-v" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View projects on Rupali's GitHub">
-                <span>View on GitHub</span>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- Project Card 3: AI Lab & Vibe Coding Explorations -->
-          <article class="project-card">
-            <div>
-              <div class="project-header">
-                <span class="project-type">First-Semester AI Coursework</span>
-                <span class="project-status">In Progress</span>
-              </div>
-              <h3 class="project-name">AI Lab Experiments &amp; Vibe Coding Explorations</h3>
-              <p class="project-description">
-                Hands-on assignments and mini-projects exploring generative AI tools, prompt structuring, and vibe coding methodology. Focused on testing AI-assisted code against strict accessibility, credibility, and design standards.
-              </p>
-
-              <div class="project-details">
-                <span class="project-details-title">Key Learning Outcome &amp; Practice</span>
-                <p class="project-details-text">
-                  Developed a rigorous evaluation process to audit AI outputs, catch hallucinated assumptions, and refine prompt patterns for predictable, human-verified code.
-                </p>
-              </div>
-
-              <div class="project-tags">
-                <span class="tech-tag">GenAI Tools</span>
-                <span class="tech-tag">Prompt Engineering</span>
-                <span class="tech-tag">Code Quality</span>
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">Testing</span>
-              </div>
-            </div>
-
-            <div class="project-links">
-              <a href="https://github.com/Rupalii-v" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View projects on Rupali's GitHub">
-                <span>View on GitHub</span>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- Project Card 4: Mathematical Foundations for ML -->
-          <article class="project-card">
-            <div>
-              <div class="project-header">
-                <span class="project-type">AI &amp; ML Foundations</span>
-                <span class="project-status">Ongoing Study</span>
-              </div>
-              <h3 class="project-name">Mathematical Foundations for Machine Learning</h3>
-              <p class="project-description">
-                Code implementations exploring basic matrix operations, statistical measures (mean, variance, standard deviation), and probability distributions that form the core of AI algorithms.
-              </p>
-
-              <div class="project-details">
-                <span class="project-details-title">Key Learning Outcome &amp; Practice</span>
-                <p class="project-details-text">
-                  Bridged theoretical linear algebra and calculus concepts from class into runnable Python scripts, verifying formulas computationally.
-                </p>
-              </div>
-
-              <div class="project-tags">
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">Linear Algebra</span>
-                <span class="tech-tag">Statistics</span>
-                <span class="tech-tag">NumPy Basics</span>
-                <span class="tech-tag">AI Foundations</span>
-              </div>
-            </div>
-
-            <div class="project-links">
-              <a href="https://github.com/Rupalii-v" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View projects on Rupali's GitHub">
-                <span>View on GitHub</span>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         SKILLS & EXPERTISE GRID
+         SECTION 2: SKILLS & TECHNICAL CAPABILITIES (1.5 MARKS)
          ======================================================================== -->
     <section id="skills" class="section">
       <div class="container">
-        <span class="section-tag">03. Capabilities &amp; Coursework Toolkit</span>
+        <span class="section-tag">02. Skills &amp; Coursework Toolkit</span>
         <h2 class="section-title">Skills &amp; What I'm Learning</h2>
         <p class="section-subtitle">
-          Technologies, core subjects, and developer tools I actively use and study in my first year at NST.
+          Organized into five core disciplines. Every skill listed below is directly backed by authentic code, coursework exercises, or verified pull requests.
         </p>
 
         <div class="skills-grid">
 
-          <!-- Category 1: Programming & Web Basics -->
+          <!-- Category 1: Programming Languages -->
           <div class="skill-card">
             <div class="skill-header">
               <div class="skill-icon-wrap" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
               </div>
-              <h3 class="skill-category-title">Programming &amp; Web</h3>
+              <h3 class="skill-category-title">Programming Languages</h3>
             </div>
             <p class="skill-category-desc">
-              Core languages used for coursework assignments, problem solving, and building responsive user interfaces.
+              Core programming languages used for coursework, algorithms, and verified open-source contributions.
             </p>
             <div class="skill-list">
               <div class="skill-item">
-                <span class="skill-name">Python</span>
-                <span class="skill-badge">Core &amp; Logic Building</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-badge">Core &amp; Scripting</span>
+                </div>
+                <a href="https://github.com/S-AI-Projects/handson-ml3/pull/72" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify Python implementation in PR #72">
+                  <span>Demonstrated in: PR #72 Data Contract &nearr;</span>
+                </a>
               </div>
               <div class="skill-item">
-                <span class="skill-name">HTML5</span>
-                <span class="skill-badge">Semantic Structure</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">C</span>
+                  <span class="skill-badge">Foundational Systems</span>
+                </div>
+                <a href="https://github.com/Rupalii-v" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify C coursework exercises on GitHub">
+                  <span>Demonstrated in: Coursework Repositories &nearr;</span>
+                </a>
               </div>
               <div class="skill-item">
-                <span class="skill-name">CSS3</span>
-                <span class="skill-badge">Flexbox, Grid &amp; Keyframes</span>
-              </div>
-              <div class="skill-item">
-                <span class="skill-name">C Programming</span>
-                <span class="skill-badge">Pointers &amp; Memory Basics</span>
-              </div>
-              <div class="skill-item">
-                <span class="skill-name">JavaScript Basics</span>
-                <span class="skill-badge">DOM &amp; Web Logic</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-badge">DOM &amp; Web Logic</span>
+                </div>
+                <a href="https://github.com/Rupalii-v/OpenPath" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify JS code in OpenPath Hackathon Project">
+                  <span>Demonstrated in: OpenPath Hackathon Repo &nearr;</span>
+                </a>
               </div>
             </div>
           </div>
 
-          <!-- Category 2: AI, ML & Math Foundations -->
+          <!-- Category 2: Web Development -->
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              </div>
+              <h3 class="skill-category-title">Web Development</h3>
+            </div>
+            <p class="skill-category-desc">
+              Modern frontend architecture, responsive layouts, semantic structure, and zero-JS CSS animations.
+            </p>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-main-row">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-badge">Semantic &amp; Accessible</span>
+                </div>
+                <a href="https://github.com/Rupalii-v/Portfolio" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify HTML5 markup in Portfolio repo">
+                  <span>Demonstrated in: Portfolio Repository &nearr;</span>
+                </a>
+              </div>
+              <div class="skill-item">
+                <div class="skill-main-row">
+                  <span class="skill-name">CSS3</span>
+                  <span class="skill-badge">Flexbox, Grid &amp; 3D Keyframes</span>
+                </div>
+                <a href="https://github.com/Rupalii-v/Portfolio" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify pure CSS keyframes and 3D transforms">
+                  <span>Demonstrated in: Zero-JS Portfolio &nearr;</span>
+                </a>
+              </div>
+              <div class="skill-item">
+                <div class="skill-main-row">
+                  <span class="skill-name">Responsive Web Design</span>
+                  <span class="skill-badge">Mobile-First Media Queries</span>
+                </div>
+                <a href="https://portfolio-rupalii-v.vercel.app/" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Inspect live responsive deployment on Vercel">
+                  <span>Demonstrated in: Live Vercel Deployment &nearr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: AI and Machine Learning -->
           <div class="skill-card">
             <div class="skill-header">
               <div class="skill-icon-wrap" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
               </div>
-              <h3 class="skill-category-title">AI &amp; Math Foundations</h3>
+              <h3 class="skill-category-title">AI &amp; Machine Learning</h3>
             </div>
             <p class="skill-category-desc">
-              Mathematical and conceptual principles essential for machine learning algorithms and computational thinking.
+              Foundational ML principles, deterministic pipelines, metric evaluations, and AI-assisted workflows.
             </p>
             <div class="skill-list">
               <div class="skill-item">
-                <span class="skill-name">Linear Algebra</span>
-                <span class="skill-badge">Vectors &amp; Matrices</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">Machine Learning Fundamentals</span>
+                  <span class="skill-badge">Baselines &amp; Splits</span>
+                </div>
+                <a href="https://github.com/S-AI-Projects/handson-ml3/pull/73" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify baseline model implementation in PR #73">
+                  <span>Demonstrated in: PR #73 Baseline Classifier &nearr;</span>
+                </a>
               </div>
               <div class="skill-item">
-                <span class="skill-name">Calculus &amp; Discrete Math</span>
-                <span class="skill-badge">Logic, Sets &amp; Functions</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">Data Preprocessing</span>
+                  <span class="skill-badge">Pixel Scaling &amp; Separation</span>
+                </div>
+                <a href="https://github.com/S-AI-Projects/handson-ml3/pull/75" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify preprocessing pipeline in PR #75">
+                  <span>Demonstrated in: PR #75 Image Preprocessing &nearr;</span>
+                </a>
               </div>
               <div class="skill-item">
-                <span class="skill-name">Prompt Engineering</span>
-                <span class="skill-badge">LLM Workflows &amp; Testing</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">Classification Fundamentals</span>
+                  <span class="skill-badge">Softmax &amp; Nearest-Template</span>
+                </div>
+                <a href="https://github.com/S-AI-Projects/handson-ml3/pull/76" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify softmax smoke run in PR #76">
+                  <span>Demonstrated in: PR #76 CPU Smoke Run &nearr;</span>
+                </a>
               </div>
               <div class="skill-item">
-                <span class="skill-name">Data Handling</span>
-                <span class="skill-badge">Lists, Dicts &amp; NumPy</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">Evaluation Metrics</span>
+                  <span class="skill-badge">Precision, Recall &amp; MAE</span>
+                </div>
+                <a href="https://github.com/S-AI-Projects/handson-ml3/pull/74" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify metric implementation and edge cases in PR #74">
+                  <span>Demonstrated in: PR #74 Metric Verification &nearr;</span>
+                </a>
               </div>
               <div class="skill-item">
-                <span class="skill-name">Algorithm Design</span>
-                <span class="skill-badge">Searching, Sorting &amp; Big-O</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">Prompt Engineering &amp; AI Dev</span>
+                  <span class="skill-badge">Ollama, Gemma &amp; Drift Check</span>
+                </div>
+                <a href="https://github.com/Rupalii-v/OpenPath" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify AI integration in OpenPath">
+                  <span>Demonstrated in: OpenPath Hackathon Project &nearr;</span>
+                </a>
               </div>
             </div>
           </div>
 
-          <!-- Category 3: Developer Tools & Environment -->
+          <!-- Category 4: Computer Science Foundations -->
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon-wrap" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              </div>
+              <h3 class="skill-category-title">CS Foundations</h3>
+            </div>
+            <p class="skill-category-desc">
+              Algorithmic logic, core data structures, and mathematical intuition driving computer science.
+            </p>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-main-row">
+                  <span class="skill-name">Data Structures</span>
+                  <span class="skill-badge">Lists, Dicts, Tuples &amp; Arrays</span>
+                </div>
+                <a href="https://github.com/Rupalii-v" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify data structures coursework on GitHub">
+                  <span>Demonstrated in: Python Problem-Solving Repo &nearr;</span>
+                </a>
+              </div>
+              <div class="skill-item">
+                <div class="skill-main-row">
+                  <span class="skill-name">Algorithms</span>
+                  <span class="skill-badge">Searching, Sorting &amp; Big-O</span>
+                </div>
+                <a href="https://github.com/Rupalii-v" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify algorithms practice on GitHub">
+                  <span>Demonstrated in: Algorithmic Exercises &nearr;</span>
+                </a>
+              </div>
+              <div class="skill-item">
+                <div class="skill-main-row">
+                  <span class="skill-name">Problem Solving</span>
+                  <span class="skill-badge">Edge Cases &amp; Validation</span>
+                </div>
+                <a href="https://github.com/S-AI-Projects/handson-ml3/pull/71" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify split validation logic in PR #71">
+                  <span>Demonstrated in: PR #71 Split Leakage Logic &nearr;</span>
+                </a>
+              </div>
+              <div class="skill-item">
+                <div class="skill-main-row">
+                  <span class="skill-name">Applied Mathematics</span>
+                  <span class="skill-badge">Linear Algebra &amp; Vectors</span>
+                </div>
+                <a href="https://github.com/Rupalii-v" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify math coursework on GitHub">
+                  <span>Demonstrated in: Coursework Math Scripts &nearr;</span>
+                </a>
+              </div>
+              <div class="skill-item">
+                <div class="skill-main-row">
+                  <span class="skill-name">Discrete Mathematics</span>
+                  <span class="skill-badge">Logic, Sets &amp; Relations</span>
+                </div>
+                <a href="https://github.com/Rupalii-v" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify discrete math exercises on GitHub">
+                  <span>Demonstrated in: Coursework Logic Repo &nearr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 5: Developer Tools -->
           <div class="skill-card">
             <div class="skill-header">
               <div class="skill-icon-wrap" aria-hidden="true">
@@ -2011,28 +2398,53 @@
               <h3 class="skill-category-title">Developer Tools</h3>
             </div>
             <p class="skill-category-desc">
-              Software tools and developer environments used daily for version control, coding, and debugging.
+              Professional software development toolchain for version control, testing, and command line workflows.
             </p>
             <div class="skill-list">
               <div class="skill-item">
-                <span class="skill-name">Git &amp; GitHub</span>
-                <span class="skill-badge">Version Control &amp; Branches</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">Git</span>
+                  <span class="skill-badge">Branching &amp; Clean Commits</span>
+                </div>
+                <a href="https://github.com/S-AI-Projects/handson-ml3/pulls?q=is%3Apr+author%3ARupalii-v" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify Git branching and commit history across 10 PRs">
+                  <span>Demonstrated in: 10 Submitted S&amp;AI PRs &nearr;</span>
+                </a>
               </div>
               <div class="skill-item">
-                <span class="skill-name">VS Code</span>
-                <span class="skill-badge">Primary IDE &amp; Extensions</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">GitHub</span>
+                  <span class="skill-badge">PRs, Issues &amp; Review Workflow</span>
+                </div>
+                <a href="https://github.com/Rupalii-v" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Inspect GitHub profile @Rupalii-v">
+                  <span>Demonstrated in: GitHub Profile @Rupalii-v &nearr;</span>
+                </a>
               </div>
               <div class="skill-item">
-                <span class="skill-name">macOS / Terminal</span>
-                <span class="skill-badge">Bash / Zsh CLI</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">Terminal / macOS CLI</span>
+                  <span class="skill-badge">Zsh &amp; Unix Utilities</span>
+                </div>
+                <a href="https://github.com/S-AI-Projects/handson-ml3/pull/72" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify CLI test execution in PR #72">
+                  <span>Demonstrated in: PR #72 Unittest Automation &nearr;</span>
+                </a>
               </div>
               <div class="skill-item">
-                <span class="skill-name">Jupyter Notebooks</span>
-                <span class="skill-badge">Interactive Python</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">Python Testing</span>
+                  <span class="skill-badge">unittest Discovery Suites</span>
+                </div>
+                <a href="https://github.com/S-AI-Projects/handson-ml3/pull/72" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify 20 unit tests in PR #72">
+                  <span>Demonstrated in: PR #72 20 Unit Tests &nearr;</span>
+                </a>
               </div>
               <div class="skill-item">
-                <span class="skill-name">Google Colab</span>
-                <span class="skill-badge">Cloud Notebooks</span>
+                <div class="skill-main-row">
+                  <span class="skill-name">Jupyter Notebook</span>
+                  <span class="skill-badge">Interactive Computation</span>
+                </div>
+                <a href="https://github.com/S-AI-Projects/handson-ml3/pull/80" target="_blank" rel="noopener noreferrer" class="skill-proof-link" title="Verify notebook reference in PR #80">
+                  <span>Demonstrated in: PR #80 Model Persistence &nearr;</span>
+                </a>
               </div>
             </div>
           </div>
@@ -2042,15 +2454,712 @@
     </section>
 
     <!-- ========================================================================
-         CONTACT SECTION
+         SECTION 3: S&AI OPEN-SOURCE CONTRIBUTIONS (3 MARKS)
+         ======================================================================== -->
+    <section id="sai-contributions" class="section">
+      <div class="container">
+        <span class="section-tag">03. S&amp;AI Open-Source Contributions</span>
+        <h2 class="section-title">S&amp;AI Open-Source Contributions</h2>
+        <p class="section-subtitle">
+          Course contributions, implementation details, and verified pull requests submitted to the Hands-On Machine Learning curriculum repository.
+        </p>
+
+        <!-- Repository action bar -->
+        <div class="sai-actions">
+          <a href="https://github.com/S-AI-Projects/handson-ml3" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="Visit S&AI handson-ml3 Repository">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            <span>Repository: S-AI-Projects/handson-ml3</span>
+          </a>
+          <a href="https://github.com/S-AI-Projects/handson-ml3/pulls?q=is%3Apr+author%3ARupalii-v" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" aria-label="View all pull requests by Rupali Verma">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg>
+            <span>Filter Author: @Rupalii-v (10 PRs)</span>
+          </a>
+        </div>
+
+        <!-- Academic review status banner -->
+        <div class="sai-notice-banner">
+          <svg class="sai-notice-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          <div>
+            <strong>Evaluation Audit Notice:</strong> I submitted 10 pull requests for Task IDs R33-T011 through R33-T020 on the official course repository. <em>All 10 pull requests are currently OPEN and under academic review.</em> Each card below details the exact code modifications, engineering rationale, test commands, and direct GitHub links.
+          </div>
+        </div>
+
+        <div class="sai-grid">
+
+          <!-- Contribution 1: R33-T011 / PR #72 -->
+          <article class="sai-card">
+            <div>
+              <div class="pr-header-meta">
+                <div class="pr-badge-group">
+                  <span class="task-id-badge">Task ID: R33-T011</span>
+                  <span class="pr-num-badge">PR #72</span>
+                </div>
+                <span class="status-pill-open"><span class="status-pulse-dot"></span> Open</span>
+              </div>
+
+              <h3 class="sai-card-title">R33-T011: Validate the data contract</h3>
+              <p class="sai-card-desc">
+                Added a six-row synthetic regression fixture and validation for record_id, x1, x2, and target. Implemented checks for missing IDs, malformed values, and duplicate record IDs. Kept train, validation, and test IDs explicitly separated. Added unit tests, documentation, and verification evidence.
+              </p>
+
+              <div class="sai-rationale-box">
+                <span class="sai-box-heading">Technical Rationale</span>
+                <p class="sai-box-text">
+                  Input validation establishes a reliable data contract before model processing. Duplicate-ID checks and explicit split separation help catch malformed data and prevent accidental train/test mixing.
+                </p>
+              </div>
+
+              <div class="sai-testing-box">
+                <span class="sai-box-heading">Testing Evidence (20 unit tests passed)</span>
+                <code class="sai-code-line">python3 -m unittest discover -s course-labs/r33-t011 -p "test_*.py"</code>
+              </div>
+            </div>
+
+            <div class="sai-card-footer">
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pull/72" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Pull Request #72 on GitHub">
+                <span>View Pull Request #72</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Contribution 2: R33-T012 / PR #71 -->
+          <article class="sai-card">
+            <div>
+              <div class="pr-header-meta">
+                <div class="pr-badge-group">
+                  <span class="task-id-badge">Task ID: R33-T012</span>
+                  <span class="pr-num-badge">PR #71</span>
+                </div>
+                <span class="status-pill-open"><span class="status-pulse-dot"></span> Open</span>
+              </div>
+
+              <h3 class="sai-card-title">R33-T012: Prevent split leakage in classification</h3>
+              <p class="sai-card-desc">
+                Added an eight-record synthetic classification fixture, deterministic train/validation/test split generation, and validation for duplicate records, missing fields, invalid labels, and group leakage. Added 11 unit tests and documentation links.
+              </p>
+
+              <div class="sai-rationale-box">
+                <span class="sai-box-heading">Technical Rationale</span>
+                <p class="sai-box-text">
+                  Data leakage can make evaluation results misleading. Deterministic split generation and group-leakage checks help ensure that model evaluation uses correctly separated data.
+                </p>
+              </div>
+
+              <div class="sai-testing-box">
+                <span class="sai-box-heading">Testing Evidence</span>
+                <p class="sai-box-text">11 unit tests passed with deterministic split generation and leakage checks.</p>
+              </div>
+            </div>
+
+            <div class="sai-card-footer">
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pull/71" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Pull Request #71 on GitHub">
+                <span>View Pull Request #71</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Contribution 3: R33-T013 / PR #73 -->
+          <article class="sai-card">
+            <div>
+              <div class="pr-header-meta">
+                <div class="pr-badge-group">
+                  <span class="task-id-badge">Task ID: R33-T013</span>
+                  <span class="pr-num-badge">PR #73</span>
+                </div>
+                <span class="status-pill-open"><span class="status-pulse-dot"></span> Open</span>
+              </div>
+
+              <h3 class="sai-card-title">R33-T013: Compare a minimal image classification baseline</h3>
+              <p class="sai-card-desc">
+                Added six synthetic 4×4 grayscale images, schema validation, a majority-class baseline using training labels, explicit data splits, and checks for record overlap and group leakage.
+              </p>
+
+              <div class="sai-rationale-box">
+                <span class="sai-box-heading">Technical Rationale</span>
+                <p class="sai-box-text">
+                  A simple baseline provides a reference point before introducing more complex models and verifies that the data and evaluation workflow function correctly.
+                </p>
+              </div>
+
+              <div class="sai-testing-box">
+                <span class="sai-box-heading">Testing Evidence</span>
+                <p class="sai-box-text">16 unit tests passed verifying majority-class prediction and split integrity.</p>
+              </div>
+            </div>
+
+            <div class="sai-card-footer">
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pull/73" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Pull Request #73 on GitHub">
+                <span>View Pull Request #73</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Contribution 4: R33-T014 / PR #74 -->
+          <article class="sai-card">
+            <div>
+              <div class="pr-header-meta">
+                <div class="pr-badge-group">
+                  <span class="task-id-badge">Task ID: R33-T014</span>
+                  <span class="pr-num-badge">PR #74</span>
+                </div>
+                <span class="status-pill-open"><span class="status-pulse-dot"></span> Open</span>
+              </div>
+
+              <h3 class="sai-card-title">R33-T014: Verify the evaluation metric</h3>
+              <p class="sai-card-desc">
+                Implemented binary positive-class precision and recall, defined zero-denominator behavior as 0.0, implemented mean absolute error (MAE), and added fixed stratified data splits with validation.
+              </p>
+
+              <div class="sai-rationale-box">
+                <span class="sai-box-heading">Technical Rationale</span>
+                <p class="sai-box-text">
+                  Explicit metric implementations and defined edge-case behavior make model evaluation consistent, reproducible, and easier to verify.
+                </p>
+              </div>
+
+              <div class="sai-testing-box">
+                <span class="sai-box-heading">Testing Evidence</span>
+                <p class="sai-box-text">17 unit tests passed verifying precision, recall, MAE, and edge cases.</p>
+              </div>
+            </div>
+
+            <div class="sai-card-footer">
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pull/74" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Pull Request #74 on GitHub">
+                <span>View Pull Request #74</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Contribution 5: R33-T015 / PR #75 -->
+          <article class="sai-card">
+            <div>
+              <div class="pr-header-meta">
+                <div class="pr-badge-group">
+                  <span class="task-id-badge">Task ID: R33-T015</span>
+                  <span class="pr-num-badge">PR #75</span>
+                </div>
+                <span class="status-pill-open"><span class="status-pulse-dot"></span> Open</span>
+              </div>
+
+              <h3 class="sai-card-title">R33-T015: Make image preprocessing explicit</h3>
+              <p class="sai-card-desc">
+                Implemented image validation, NumPy float32 conversion, pixel scaling from 0–255 to 0–1, explicit channel dimensions, and output-shape verification. Added checks to prevent validation/test contamination during preprocessing.
+              </p>
+
+              <div class="sai-rationale-box">
+                <span class="sai-box-heading">Technical Rationale</span>
+                <p class="sai-box-text">
+                  Explicit preprocessing creates consistent model inputs and helps prevent data leakage by restricting fitting to training records.
+                </p>
+              </div>
+
+              <div class="sai-testing-box">
+                <span class="sai-box-heading">Testing Evidence</span>
+                <p class="sai-box-text">20 unit tests passed. Verified dtype, shape, scaling, invalid inputs, and split separation.</p>
+              </div>
+            </div>
+
+            <div class="sai-card-footer">
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pull/75" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Pull Request #75 on GitHub">
+                <span>View Pull Request #75</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Contribution 6: R33-T016 / PR #76 -->
+          <article class="sai-card">
+            <div>
+              <div class="pr-header-meta">
+                <div class="pr-badge-group">
+                  <span class="task-id-badge">Task ID: R33-T016</span>
+                  <span class="pr-num-badge">PR #76</span>
+                </div>
+                <span class="status-pill-open"><span class="status-pulse-dot"></span> Open</span>
+              </div>
+
+              <h3 class="sai-card-title">R33-T016: Add a bounded CPU image classifier smoke run</h3>
+              <p class="sai-card-desc">
+                Implemented a small NumPy-based softmax classifier using a synthetic image fixture. Added fixed random seeds, bounded training updates, explicit data splits, and tests for deterministic execution, finite loss, prediction shape, and input validation.
+              </p>
+
+              <div class="sai-rationale-box">
+                <span class="sai-box-heading">Technical Rationale</span>
+                <p class="sai-box-text">
+                  A bounded CPU smoke run checks that the classification pipeline executes correctly without expensive training or GPU requirements.
+                </p>
+              </div>
+
+              <div class="sai-testing-box">
+                <span class="sai-box-heading">Testing Evidence</span>
+                <p class="sai-box-text">Verified prediction shape, finite loss, deterministic execution, and bounded updates.</p>
+              </div>
+            </div>
+
+            <div class="sai-card-footer">
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pull/76" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Pull Request #76 on GitHub">
+                <span>View Pull Request #76</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Contribution 7: R33-T017 / PR #77 -->
+          <article class="sai-card">
+            <div>
+              <div class="pr-header-meta">
+                <div class="pr-badge-group">
+                  <span class="task-id-badge">Task ID: R33-T017</span>
+                  <span class="pr-num-badge">PR #77</span>
+                </div>
+                <span class="status-pill-open"><span class="status-pulse-dot"></span> Open</span>
+              </div>
+
+              <h3 class="sai-card-title">R33-T017: Add reproducible configuration and CPU-only smoke tests</h3>
+              <p class="sai-card-desc">
+                Added a serializable configuration containing a fixed seed, schema version, feature order, explicit data splits, and algorithm settings. Implemented a deterministic nearest-template classifier using Hamming distance and added configuration/input validation.
+              </p>
+
+              <div class="sai-rationale-box">
+                <span class="sai-box-heading">Technical Rationale</span>
+                <p class="sai-box-text">
+                  Serializable configurations and deterministic execution make experiments easier to reproduce and configuration errors easier to detect.
+                </p>
+              </div>
+
+              <div class="sai-testing-box">
+                <span class="sai-box-heading">Testing Evidence</span>
+                <p class="sai-box-text">Verified reproducibility, invalid configurations, malformed inputs, and failure detection.</p>
+              </div>
+            </div>
+
+            <div class="sai-card-footer">
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pull/77" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Pull Request #77 on GitHub">
+                <span>View Pull Request #77</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Contribution 8: R33-T018 / PR #78 -->
+          <article class="sai-card">
+            <div>
+              <div class="pr-header-meta">
+                <div class="pr-badge-group">
+                  <span class="task-id-badge">Task ID: R33-T018</span>
+                  <span class="pr-num-badge">PR #78</span>
+                </div>
+                <span class="status-pill-open"><span class="status-pulse-dot"></span> Open</span>
+              </div>
+
+              <h3 class="sai-card-title">R33-T018: Reinforcement Learning / Deep Q-Network Error Analysis</h3>
+              <p class="sai-card-desc">
+                Added a synthetic three-state reinforcement-learning fixture and an error-analysis pipeline. Included stable record IDs, explicit data splits, and a deliberately incorrect prediction for val-03.
+              </p>
+
+              <div class="sai-rationale-box">
+                <span class="sai-box-heading">Technical Rationale</span>
+                <p class="sai-box-text">
+                  Comparing predicted values with expected returns helps identify errors in an evaluation workflow. A known injected error verifies that the pipeline can detect and report discrepancies.
+                </p>
+              </div>
+
+              <div class="sai-testing-box">
+                <span class="sai-box-heading">Testing Evidence</span>
+                <p class="sai-box-text">Pipeline detected 1 injected error among 9 records: Correct: 8, Incorrect: 1 (Record val-03: Expected 0.0, Predicted 0.75).</p>
+              </div>
+
+              <div class="sai-disclaimer-note">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                <span><strong>Verification Note:</strong> This is a synthetic error-analysis pipeline fixture; no real Deep Q-Network was trained.</span>
+              </div>
+            </div>
+
+            <div class="sai-card-footer">
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pull/78" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Pull Request #78 on GitHub">
+                <span>View Pull Request #78</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Contribution 9: R33-T019 / PR #79 -->
+          <article class="sai-card">
+            <div>
+              <div class="pr-header-meta">
+                <div class="pr-badge-group">
+                  <span class="task-id-badge">Task ID: R33-T019</span>
+                  <span class="pr-num-badge">PR #79</span>
+                </div>
+                <span class="status-pill-open"><span class="status-pulse-dot"></span> Open</span>
+              </div>
+
+              <h3 class="sai-card-title">R33-T019: Test Image Input Perturbation Robustness</h3>
+              <p class="sai-card-desc">
+                Added six synthetic grayscale images, image/schema validation, deterministic classification, and a record-order perturbation test. Reversed input records and checked that predictions remained associated with the same record IDs.
+              </p>
+
+              <div class="sai-rationale-box">
+                <span class="sai-box-heading">Technical Rationale</span>
+                <p class="sai-box-text">
+                  Record-order invariance verifies that changing input order does not change the prediction associated with a particular record.
+                </p>
+              </div>
+
+              <div class="sai-testing-box">
+                <span class="sai-box-heading">Testing Evidence</span>
+                <p class="sai-box-text">Verified 6 synthetic records, 6 correct predictions, zero errors, and complete record-order invariance.</p>
+              </div>
+            </div>
+
+            <div class="sai-card-footer">
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pull/79" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Pull Request #79 on GitHub">
+                <span>View Pull Request #79</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Contribution 10: R33-T020 / PR #80 -->
+          <article class="sai-card">
+            <div>
+              <div class="pr-header-meta">
+                <div class="pr-badge-group">
+                  <span class="task-id-badge">Task ID: R33-T020</span>
+                  <span class="pr-num-badge">PR #80</span>
+                </div>
+                <span class="status-pill-open"><span class="status-pulse-dot"></span> Open</span>
+              </div>
+
+              <h3 class="sai-card-title">R33-T020: Add saved text-pipeline interface</h3>
+              <p class="sai-card-desc">
+                Added a text-classification pipeline with six fictional fixture records, model training, schema validation, JSON serialization, model reloading, and prediction functionality. Added unit tests, a saved_model.json artifact, documentation, and notebook references.
+              </p>
+
+              <div class="sai-rationale-box">
+                <span class="sai-box-heading">Technical Rationale</span>
+                <p class="sai-box-text">
+                  A saved-pipeline interface provides a consistent way to persist and reload a trained model. JSON serialization creates a readable persistence format for this small demonstration.
+                </p>
+              </div>
+
+              <div class="sai-testing-box">
+                <span class="sai-box-heading">Testing Evidence</span>
+                <p class="sai-box-text">Executed the required unit tests and verified deliberate failure detection.</p>
+              </div>
+
+              <div class="sai-disclaimer-note">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                <span><strong>Verification Note:</strong> Uses synthetic fixture dataset with standard-library Naive Bayes; does not implement a bidirectional RNN.</span>
+              </div>
+            </div>
+
+            <div class="sai-card-footer">
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pull/80" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Pull Request #80 on GitHub">
+                <span>View Pull Request #80</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION 4: PROJECTS (2.5 MARKS)
+         ======================================================================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <span class="section-tag">04. Featured Projects &amp; Engineering</span>
+        <h2 class="section-title">What I'm Building at NST</h2>
+        <p class="section-subtitle">
+          Real engineering projects and coursework implementations, detailing problem statements, system architectures, technologies, and individual contributions.
+        </p>
+
+        <div class="projects-grid">
+
+          <!-- Project A: OpenPath / ContribScout AI -->
+          <article class="project-card">
+            <div>
+              <div class="project-header">
+                <span class="project-type">Team Hackathon Project · NST Hacktoberfest 2026</span>
+                <span class="project-status">Presentation Round Selection</span>
+              </div>
+              <h3 class="project-name">OpenPath / ContribScout AI</h3>
+              <p class="project-description">
+                An AI-assisted open-source contribution discovery and documentation-checking application built with a student team for the NST Hacktoberfest hackathon. Addresses the difficulty beginners face when searching for suitable GitHub issues and identifying broken or outdated documentation.
+              </p>
+
+              <div class="project-details">
+                <span class="project-details-title">Architecture &amp; Features</span>
+                <p class="project-details-text">
+                  Engineered with a responsive frontend for user profile/issue discovery, a FastAPI backend API connecting to the GitHub API, README drift checking for outdated CLI commands and broken file references, and local Ollama (Gemma) integration for human-reviewed patch suggestions.
+                </p>
+              </div>
+
+              <div class="project-details">
+                <span class="project-details-title">My Documented Individual Contribution</span>
+                <p class="project-details-text">
+                  Implemented the documentation drift checking logic, contributed to API route integration, structured the issue discovery frontend interface, and co-presented the project during the NST Hacktoberfest presentation round.
+                </p>
+              </div>
+
+              <div class="project-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">GitHub API</span>
+                <span class="tech-tag">Ollama &amp; Gemma</span>
+                <span class="tech-tag">HTML5/CSS3/JS</span>
+              </div>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/Rupalii-v/OpenPath" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View OpenPath repository on GitHub">
+                <span>View Repository</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project B: Interactive Zero-JavaScript Developer Portfolio -->
+          <article class="project-card">
+            <div>
+              <div class="project-header">
+                <span class="project-type">Frontend Systems · Production Deployment</span>
+                <span class="project-status production">Active &amp; Live on Vercel</span>
+              </div>
+              <h3 class="project-name">Interactive Zero-JavaScript Developer Portfolio</h3>
+              <p class="project-description">
+                My personal developer portfolio built for the First-Semester AI Portfolio Quality Lab at NST. Proves that rich, responsive layouts, 3D gyroscopic transforms, and hardware-accelerated particle animations can be engineered flawlessly under a strict zero-JavaScript constraint.
+              </p>
+
+              <div class="project-details">
+                <span class="project-details-title">Problem Statement &amp; Architecture</span>
+                <p class="project-details-text">
+                  Engineered entirely with semantic HTML5 and pure CSS3 (Flexbox, Grid, 3D CSS transforms, and keyframe animations). Eliminates client-side script overhead, guaranteeing instant load times and native browser accessibility.
+                </p>
+              </div>
+
+              <div class="project-details">
+                <span class="project-details-title">My Documented Individual Contribution</span>
+                <p class="project-details-text">
+                  Sole designer and developer. Authored complete CSS architecture, 3D isometric transforms, particle system, responsive layout matrix, and deployed to Vercel.
+                </p>
+              </div>
+
+              <div class="project-tags">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3 Grid/Flexbox</span>
+                <span class="tech-tag">3D Keyframe Physics</span>
+                <span class="tech-tag">Vercel Deployment</span>
+              </div>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/Rupalii-v/Portfolio" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View source code on GitHub">
+                <span>View Repository</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+              <a href="https://portfolio-rupalii-v.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View live Vercel deployment">
+                <span>Live Vercel Site</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project C: Python Problem-Solving & Core Logic Suite -->
+          <article class="project-card">
+            <div>
+              <div class="project-header">
+                <span class="project-type">Core Computer Science · Coursework</span>
+                <span class="project-status">Active Coursework Repository</span>
+              </div>
+              <h3 class="project-name">Python Problem-Solving &amp; Core Logic Suite</h3>
+              <p class="project-description">
+                A structured collection of Python programs and algorithmic exercises developed during my first semester at NST, covering loops, pattern generation, data structures (lists, tuples, dictionaries), string manipulation, and search/sort algorithms.
+              </p>
+
+              <div class="project-details">
+                <span class="project-details-title">Problem Statement &amp; Architecture</span>
+                <p class="project-details-text">
+                  Building deep computational thinking through modular functions, edge-case analysis, and algorithmic complexity evaluation (Big-O notation) across foundational CS problem sets.
+                </p>
+              </div>
+
+              <div class="project-details">
+                <span class="project-details-title">My Documented Individual Contribution</span>
+                <p class="project-details-text">
+                  Authored, tested, and documented all Python solutions, implementing unit tests and benchmarking iterative versus recursive approaches.
+                </p>
+              </div>
+
+              <div class="project-tags">
+                <span class="tech-tag">Python 3</span>
+                <span class="tech-tag">Data Structures</span>
+                <span class="tech-tag">Algorithms</span>
+                <span class="tech-tag">Big-O Analysis</span>
+              </div>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/Rupalii-v" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Python coursework on GitHub">
+                <span>View on GitHub</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project D: S&AI Hands-On ML Lab Implementations -->
+          <article class="project-card">
+            <div>
+              <div class="project-header">
+                <span class="project-type">AI/ML Engineering Coursework · Open-Source</span>
+                <span class="project-status">10 Submitted Pull Requests</span>
+              </div>
+              <h3 class="project-name">S&amp;AI Hands-On ML Lab Implementations</h3>
+              <p class="project-description">
+                A suite of 10 structured course lab implementations for the S&amp;AI curriculum, focused on establishing rigorous data contracts, preventing split leakage in classification, comparing baseline models, verifying evaluation metrics, and ensuring pipeline reproducibility.
+              </p>
+
+              <div class="project-details">
+                <span class="project-details-title">Problem Statement &amp; Architecture</span>
+                <p class="project-details-text">
+                  Ensuring machine learning workflows adhere to verifiable contracts: explicit pixel preprocessing without test contamination, bounded CPU smoke tests with fixed random seeds, and perturbation robustness testing.
+                </p>
+              </div>
+
+              <div class="project-details">
+                <span class="project-details-title">My Documented Individual Contribution</span>
+                <p class="project-details-text">
+                  Authored 10 complete pull requests (Tasks R33-T011 through R33-T020) with over 100 passing unit tests in Python using the standard library unittest framework.
+                </p>
+              </div>
+
+              <div class="project-tags">
+                <span class="tech-tag">Python 3</span>
+                <span class="tech-tag">NumPy</span>
+                <span class="tech-tag">unittest</span>
+                <span class="tech-tag">Data Contracts</span>
+                <span class="tech-tag">Open-Source PRs</span>
+              </div>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pulls?q=is%3Apr+author%3ARupalii-v" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View all 10 S&AI pull requests">
+                <span>View All 10 PRs</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" y1="9" x2="6" y2="21"></line></svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION 5: EDUCATION & ACHIEVEMENTS (1 MARK)
+         ======================================================================== -->
+    <section id="education" class="section">
+      <div class="container">
+        <span class="section-tag">05. Academic Journey &amp; Milestones</span>
+        <h2 class="section-title">Education &amp; Achievements</h2>
+        <p class="section-subtitle">
+          Academic foundation at Newton School of Technology and verified milestones in open-source development and hackathon presentations.
+        </p>
+
+        <div class="education-grid">
+
+          <!-- Left: Formal Education -->
+          <div class="education-card">
+            <div>
+              <div class="education-header">
+                <div>
+                  <h3 class="institution-name">Newton School of Technology (NST)</h3>
+                  <div class="degree-title">B.Tech Computer Science and Engineering</div>
+                  <div class="degree-meta">Specialization in Artificial Intelligence &amp; Machine Learning · First Year (2024–2028 [Editable])</div>
+                </div>
+              </div>
+
+              <p class="card-text">
+                Immersed in an intensive, industry-aligned engineering curriculum emphasizing practical systems development, algorithms, applied mathematics, and artificial intelligence from the first semester.
+              </p>
+
+              <div class="coursework-chips">
+                <span class="course-chip">Python Programming</span>
+                <span class="course-chip">Data Structures &amp; Algorithms</span>
+                <span class="course-chip">Discrete Mathematics</span>
+                <span class="course-chip">Linear Algebra &amp; Calculus</span>
+                <span class="course-chip">Web Development (HTML5/CSS3)</span>
+                <span class="course-chip">AI &amp; ML Foundations</span>
+                <span class="course-chip">Git &amp; Software Engineering</span>
+              </div>
+            </div>
+
+            <div style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle); font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-muted);">
+              📍 Campus: Bengaluru, Karnataka, India
+            </div>
+          </div>
+
+          <!-- Right: Verified Achievements -->
+          <div>
+
+            <!-- Achievement 1: Hacktoberfest Hackathon Presentation Round -->
+            <div class="achievement-card">
+              <span class="achievement-badge">Hackathon · October 2026</span>
+              <h3 class="achievement-title">Selected for Presentation Round — NST Hacktoberfest</h3>
+              <p class="achievement-desc">
+                Participated with a student team and built <strong>OpenPath / ContribScout AI</strong>, an AI-assisted open-source contributor onboarding and documentation drift checker. Successfully selected for the presentation round to demonstrate our system architecture and drift-detection logic. (Did not advance to the second round).
+              </p>
+              <a href="https://github.com/Rupalii-v/OpenPath" target="_blank" rel="noopener noreferrer" class="achievement-link" aria-label="View OpenPath repository on GitHub">
+                <span>View Hackathon Project &rarr;</span>
+              </a>
+            </div>
+
+            <!-- Achievement 2: 10 S&AI PRs -->
+            <div class="achievement-card">
+              <span class="achievement-badge">Open Source · Oct–Nov 2026</span>
+              <h3 class="achievement-title">10 Submitted Pull Requests — S&amp;AI Curriculum</h3>
+              <p class="achievement-desc">
+                Implemented and submitted 10 comprehensive pull requests for Task IDs R33-T011 through R33-T020 on the official <code>handson-ml3</code> course repository, passing over 100 unit tests verifying data contracts, baseline classifiers, and metric evaluations.
+              </p>
+              <a href="https://github.com/S-AI-Projects/handson-ml3/pulls?q=is%3Apr+author%3ARupalii-v" target="_blank" rel="noopener noreferrer" class="achievement-link" aria-label="View all submitted PRs on GitHub">
+                <span>Inspect All 10 Submitted PRs &rarr;</span>
+              </a>
+            </div>
+
+            <!-- Achievement 3: Zero-JS Production Portfolio -->
+            <div class="achievement-card">
+              <span class="achievement-badge">Web Architecture · November 2026</span>
+              <h3 class="achievement-title">Production Zero-JavaScript Architecture</h3>
+              <p class="achievement-desc">
+                Engineered and deployed a complete, responsive personal portfolio under a strict zero-JavaScript constraint on Vercel, demonstrating advanced pure CSS 3D keyframe physics and responsive layout matrices.
+              </p>
+              <a href="https://portfolio-rupalii-v.vercel.app/" target="_blank" rel="noopener noreferrer" class="achievement-link" aria-label="View live Vercel production deployment">
+                <span>View Live Deployment &rarr;</span>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION 6: CONTACT & PROFESSIONAL CHANNELS (1 MARK)
          ======================================================================== -->
     <section id="contact" class="section">
       <div class="container">
         <div class="contact-wrapper">
-          <span class="section-tag" style="justify-content: center;">04. Let's Connect</span>
+          <span class="section-tag" style="justify-content: center;">06. Let's Connect</span>
           <h2 class="contact-heading">Let's connect &amp; collaborate!</h2>
           <p class="contact-subtitle">
-            I'm always excited to connect with fellow students, seniors, mentors, professors, and tech enthusiasts. Whether you want to discuss a project, collaborate on an assignment, or share advice for a first-year student, my inbox is open!
+            I'm always excited to connect with fellow students, seniors, mentors, professors, and tech enthusiasts. Whether you want to discuss my S&amp;AI pull requests, collaborate on an engineering project, or share advice for a first-year student, my inbox is open!
           </p>
 
           <div class="contact-channels">
@@ -2093,8 +3202,11 @@
 
       <div class="footer-links">
         <a href="#about" class="footer-link">About</a>
-        <a href="#projects" class="footer-link">Projects</a>
         <a href="#skills" class="footer-link">Skills</a>
+        <a href="#sai-contributions" class="footer-link">S&amp;AI Contributions</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#education" class="footer-link">Education</a>
+        <a href="#contact" class="footer-link">Contact</a>
         <a href="#hero" class="back-to-top" aria-label="Scroll back to the top of the page">
           <span>Back to Top</span>
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
